@@ -1,36 +1,91 @@
-# Titanic Dataset – Exploratory Data Analysis (EDA)
+Titanic Dataset Analysis – Data Science Internship
 
-## Project Overview
-This project explores the Titanic passenger dataset using Python to identify patterns and factors associated with passenger survival.
+Author: Taskeen Shaikh
+Internship: SkillMe – Data Science
+Tools: Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
-## Objectives
-- Understand the dataset using Pandas.
-- Analyse missing values and data quality.
-- Compare survival rates by passenger class and gender.
-- Explore passenger age distribution.
-- Create visualisations to communicate key findings.
+Project Overview
 
-## Tools & Technologies
+This project focuses on analysing the Titanic passenger dataset using Python. It is part of my Data Science internship at SkillMe, where I explore datasets, perform data cleaning, engineer features, and prepare data for machine learning.
+
+Week 1 – Exploratory Data Analysis (EDA)
+
+Objective: Explore the Titanic dataset and identify meaningful patterns.
+
+Tasks Completed
+
+- Loaded and explored the dataset using Pandas.
+- Analysed missing values and data distributions.
+- Studied survival rates by gender and passenger class.
+- Created visualisations to understand passenger characteristics.
+- Identified important trends in the dataset.
+
+Key Findings
+
+- Total passengers: 891
+- Overall survival rate: 38.38%
+- Female survival rate: 74.20%
+- Male survival rate: 18.89%
+- First-class survival rate: 62.96%
+
+Week 2 – Data Cleaning and Feature Engineering
+
+Objective: Prepare the dataset for further analysis and machine learning.
+
+Tasks Completed
+
+- Handled missing Age values using median imputation.
+- Filled missing Embarked values using mode imputation.
+- Dropped Cabin due to a high percentage of missing values.
+- Created "family_size" using SibSp, Parch, and the passenger.
+- Created "is_alone" to identify passengers travelling alone.
+- Applied one-hot encoding to Sex and Embarked using Pandas.
+- Used a boxplot and IQR method to identify Fare outliers.
+- Retained Fare outliers because they may represent valid passenger fares.
+- Exported the cleaned dataset as a CSV file.
+
+Cleaning Results
+
+- Original dataset: 891 rows × 12 columns
+- Cleaned dataset: 891 rows × 16 columns
+- Missing values after cleaning: 0
+
+Project Files
+
+- "Titanic_EDA.ipynb" – Week 1 EDA notebook
+- "Titanic_Week2_Data_Cleaning.ipynb" – Week 2 cleaning and feature engineering notebook
+- "titanic_clean.csv" – Cleaned dataset
+- "08_fare_outliers.png" – Fare outlier visualisation
+
+Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Google Colab
+- GitHub
 
-## Key Analysis
-- Dataset overview and statistical summary
-- Missing-value analysis
-- Survival analysis by passenger class
-- Survival analysis by gender
-- Age distribution visualisation
+Learning Outcomes
 
-## Dataset
-Titanic: Machine Learning from Disaster – Kaggle.
+Through this project, I gained practical experience in:
 
-## Project Notebook
-See `Titanic_EDA.ipynb` for the complete analysis and visualisations.
+- Data exploration and analysis
+- Handling missing values
+- Feature engineering
+- Categorical data encoding
+- Outlier detection
+- Data visualisation
+- Exporting cleaned datasets
 
-## Author
-Taskeen Shaikh  
-B.Tech – Computer Science and Engineering (Data Science)
+Project Status
+
+- Week 1: Completed and Approved
+- Week 2: Completed
+- Week 3: Upcoming – Prediction Model using Scikit-learn
+- Week 4: Upcoming – Streamlit Dashboard
+
+---
+
+Thank you for visiting my project!
